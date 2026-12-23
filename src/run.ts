@@ -121,7 +121,7 @@ const setup = async (): Promise<RunContext> => {
     if (!aquaInstalled) {
       await aqua.action({
         githubToken: pinactToken,
-        version: "v2.66.6", // renovate: depName=aquaproj/aqua
+        version: "v2.66.7", // renovate: depName=aquaproj/aqua
         enableAquaInstall: false,
       });
     }
